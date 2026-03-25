@@ -1,2 +1,2 @@
-paramiko==2.6.0
-requests==2.22.0
+paramiko==3.4.0
+requests==2.33.0
